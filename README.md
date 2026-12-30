@@ -5,7 +5,7 @@ Alire index for Ada-Machine crates.
 ## Usage
 To use the Ada-Machine index in your projects, run:
 ```
-alr index --add=git+https://github.com/RREE/ada-machine-index --name=ada_machine
+alr index --add=git+https://github.com/Ada-Machine-Org/ada-machine-index --name=ada_machine
 ```
 
 ## Publishing
