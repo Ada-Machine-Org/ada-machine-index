@@ -1,0 +1,30 @@
+name = "stm32_pac"
+description = "Registers of STM32F401, F407, F411 and F446 in Ada and SPARK"
+version = "2026.12.1"
+licenses = "Apache-2.0"
+website = "https://github.com/Ada-Machine-Org/ada-machine-svd"
+authors = ["Ada-Machine-Org"]
+maintainers = ["Ada Machine Developers <developers@ada-machine.org>"]
+maintainers-logins = ["Ada-Machine-Org", "ThyMYthOS"]
+tags = ["embedded", "registers", "svd", "stm32"]
+project-files = ["stm32_pac.gpr"]
+
+[configuration]
+generate_ada = false
+generate_c = false
+
+[configuration.variables]
+Device = { type = "Enum", values = [
+   "stm32f401",
+   "stm32f407",
+   "stm32f411",
+   "stm32f446"
+] }
+
+[origin]
+hashes = [
+"sha256:c9aa1ae618ec0711b00e5ae4a8a4518608832085de764a8635f1f81cd368b5ff",
+"sha512:45fda03c5d1d827e5d7dcdd98dc5521e1e4398224d57e1c195bb2bdd9388c551f0e12c2bd5de85c85b4baaf4ddf27f17c3da7efdad9249008331a9ae15e8024d",
+]
+url = "https://github.com/Ada-Machine-Org/ada-machine-svd/releases/download/2026.12.001/stm32_pac-2026.12.1.tar.gz"
+
