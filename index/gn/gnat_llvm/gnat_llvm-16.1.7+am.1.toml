@@ -1,0 +1,47 @@
+name = "gnat_llvm"
+version = "16.1.7+am.1"
+provides = ["gnat=16.1.7+am.1"]
+description = "GNAT-LLVM Ada compiler, native, WebAssembly and Android runtimes"
+long-description = """
+GNAT-LLVM (GCC 16.1.0 front end, LLVM 21 back end) with prebuilt runtimes:
+
+- wasm32: rts-wasm, rts-wasm-eh, rts-wasm-emcc, rts-wasm-emcc-eh,
+  rts-wasm-wasi-eh (and -exnref variants of the EH runtimes)
+- native: rts-native, on Linux and on macOS 15 or later (x86_64 and aarch64).
+  macOS needs Apple's Command Line Tools, for the linker and the SDK
+- Android 10 or later: rts-android for arm64-v8a, armeabi-v7a and x86_64, on
+  x86_64 Linux. They need the Android NDK, r28 or later
+
+Projects use `for Target use "llvm";` and select a runtime with
+`for Runtime ("Ada") use external ("GNAT_LLVM_PREFIX") & "/lib/gnat-llvm/wasm32/rts-wasm-eh";`
+For Android, give gprbuild the runtime's android.cgpr with --config; see
+https://github.com/ovenpasta/gnat-llvm/blob/master/llvm-interface/BUILD-ANDROID.md
+"""
+maintainers = ["Manuel Stahl <thymythos@googlemail.com>"]
+maintainers-logins = ["ThyMYthOS"]
+licenses = "GPL-3.0-or-later AND GPL-3.0-or-later WITH GCC-exception-3.1 AND Apache-2.0"
+website = "https://github.com/ovenpasta/gnat-llvm"
+
+auto-gpr-with = false
+
+[configuration]
+disabled = true
+
+[environment]
+PATH.prepend = "${CRATE_ROOT}/bin"
+GNAT_LLVM_PREFIX.set = "${CRATE_ROOT}"
+
+[origin."case(os)".linux."case(host-arch)".aarch64]
+binary = true
+url = "https://github.com/Ada-Machine-Org/gnat-llvm/releases/download/v16.1.7+am.1/gnat_llvm-16.1.7+am.1-aarch64-linux.tar.gz"
+hashes = ["sha256:28afd615ce7733dce47036ec793e504ce9745b99097966064df6f15a75cca874"]
+
+[origin."case(os)".linux."case(host-arch)".x86-64]
+binary = true
+url = "https://github.com/Ada-Machine-Org/gnat-llvm/releases/download/v16.1.7+am.1/gnat_llvm-16.1.7+am.1-x86_64-linux.tar.gz"
+hashes = ["sha256:e92f10a68f58e52b4f91cd647b6f54e22fa56302d1b4768c3c66c27dd28a9378"]
+
+[origin."case(os)".macos."case(host-arch)".x86-64]
+binary = true
+url = "https://github.com/Ada-Machine-Org/gnat-llvm/releases/download/v16.1.7+am.1/gnat_llvm-16.1.7+am.1-x86_64-macos.tar.gz"
+hashes = ["sha256:49451717fad2116eb22e974362c0c6a0f9b229cad0a789f106944fbfd23b5c89"]
