@@ -1,6 +1,6 @@
 name = "gnat_llvm"
-version = "16.1.7+am.1"
-provides = ["gnat=16.1.7+am.1"]
+version = "16.1.7+am.2"
+provides = ["gnat=16.1.7+am.2"]
 description = "GNAT-LLVM Ada compiler, native, WebAssembly and Android runtimes"
 long-description = """
 GNAT-LLVM (GCC 16.1.0 front end, LLVM 21 back end) with prebuilt runtimes:
@@ -33,15 +33,20 @@ GNAT_LLVM_PREFIX.set = "${CRATE_ROOT}"
 
 [origin."case(os)".linux."case(host-arch)".aarch64]
 binary = true
-url = "https://github.com/Ada-Machine-Org/gnat-llvm/releases/download/v16.1.7+am.1/gnat_llvm-16.1.7+am.1-aarch64-linux.tar.gz"
-hashes = ["sha256:28afd615ce7733dce47036ec793e504ce9745b99097966064df6f15a75cca874"]
+url = "https://github.com/Ada-Machine-Org/gnat-llvm/releases/download/v16.1.7+am.2/gnat_llvm-16.1.7+am.2-aarch64-linux.tar.gz"
+hashes = ["sha256:4f492e9dbc1a290b5be362530a1fddaf9336a966bc9c32ba7d76f2446d91920a"]
+
+[origin."case(os)".macos."case(host-arch)".aarch64]
+binary = true
+url = "https://github.com/Ada-Machine-Org/gnat-llvm/releases/download/v16.1.7+am.2/gnat_llvm-16.1.7+am.2-aarch64-macos.tar.gz"
+hashes = ["sha256:1065dcaec908b986579557cf89e8ae3b63a26546ef36cfd481663c8827f3e89d"]
 
 [origin."case(os)".linux."case(host-arch)".x86-64]
 binary = true
-url = "https://github.com/Ada-Machine-Org/gnat-llvm/releases/download/v16.1.7+am.1/gnat_llvm-16.1.7+am.1-x86_64-linux.tar.gz"
-hashes = ["sha256:e92f10a68f58e52b4f91cd647b6f54e22fa56302d1b4768c3c66c27dd28a9378"]
+url = "https://github.com/Ada-Machine-Org/gnat-llvm/releases/download/v16.1.7+am.2/gnat_llvm-16.1.7+am.2-x86_64-linux.tar.gz"
+hashes = ["sha256:7e1c2b0988a7c39b6c319ac52e3eb96f8111972740367767b431e0e2c18a66b8"]
 
 [origin."case(os)".macos."case(host-arch)".x86-64]
 binary = true
-url = "https://github.com/Ada-Machine-Org/gnat-llvm/releases/download/v16.1.7+am.1/gnat_llvm-16.1.7+am.1-x86_64-macos.tar.gz"
-hashes = ["sha256:49451717fad2116eb22e974362c0c6a0f9b229cad0a789f106944fbfd23b5c89"]
+url = "https://github.com/Ada-Machine-Org/gnat-llvm/releases/download/v16.1.7+am.2/gnat_llvm-16.1.7+am.2-x86_64-macos.tar.gz"
+hashes = ["sha256:69eaaf62983b461f085db1d5ae31209c7e6a8e1d24792dc8ee53932e5617b93f"]
