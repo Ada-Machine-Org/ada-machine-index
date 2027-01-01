@@ -1,0 +1,28 @@
+name = "rp_pac"
+description = "Registers of RP2040 and RP2350 in Ada and SPARK"
+version = "2027.1.1"
+licenses = "BSD-3-Clause"
+website = "https://github.com/Ada-Machine-Org/ada-machine-svd"
+authors = ["Ada-Machine-Org"]
+maintainers = ["Ada Machine Developers <developers@ada-machine.org>"]
+maintainers-logins = ["Ada-Machine-Org", "ThyMYthOS"]
+tags = ["embedded", "registers", "svd", "rp"]
+project-files = ["rp_pac.gpr"]
+
+[configuration]
+generate_ada = false
+generate_c = false
+
+[configuration.variables]
+Device = { type = "Enum", values = [
+   "rp2040",
+   "rp2350"
+] }
+
+[origin]
+hashes = [
+"sha256:212912ecc7cd76eb2a55093826326d419582903700359589324bd623b0241ef6",
+"sha512:a5b1d85399f7cd6e654bcc05f4debc37466592966a37dea0cad462dc7250ae7f31be533fd99dbd1fcc6cec0c8c2d894a93bc968c7f6399ae0cdb23aa0e5c22d6",
+]
+url = "https://github.com/Ada-Machine-Org/ada-machine-svd/releases/download/2027.01.001/rp_pac-2027.1.1.tar.gz"
+

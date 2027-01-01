@@ -1,0 +1,30 @@
+name = "esp_pac"
+description = "Registers of ESP8266, ESP32, ESP32-S3 and ESP32-C3 in Ada and SPARK"
+version = "2027.1.1"
+licenses = "Apache-2.0"
+website = "https://github.com/Ada-Machine-Org/ada-machine-svd"
+authors = ["Ada-Machine-Org"]
+maintainers = ["Ada Machine Developers <developers@ada-machine.org>"]
+maintainers-logins = ["Ada-Machine-Org", "ThyMYthOS"]
+tags = ["embedded", "registers", "svd", "esp"]
+project-files = ["esp_pac.gpr"]
+
+[configuration]
+generate_ada = false
+generate_c = false
+
+[configuration.variables]
+Device = { type = "Enum", values = [
+   "esp32",
+   "esp32c3",
+   "esp32s3",
+   "esp8266"
+] }
+
+[origin]
+hashes = [
+"sha256:507ee5730e79d950d1997465a63a6f98c85ad201c580ab09ef274991a550fce0",
+"sha512:d11e3cad751e79bf9c1d4181830e191c69e8a5012d05bac878f0a5deddfe87bf76dffc0df3635ad280619e4db8850c48b57c4d7597a59be88328a91122fd239b",
+]
+url = "https://github.com/Ada-Machine-Org/ada-machine-svd/releases/download/2027.01.001/esp_pac-2027.1.1.tar.gz"
+
