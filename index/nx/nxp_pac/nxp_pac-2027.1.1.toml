@@ -1,0 +1,31 @@
+name = "nxp_pac"
+description = "Registers of the chips of Teensy LC, 3 and 4 in Ada and SPARK"
+version = "2027.1.1"
+licenses = "BSD-3-Clause"
+website = "https://github.com/Ada-Machine-Org/ada-machine-svd"
+authors = ["Ada-Machine-Org"]
+maintainers = ["Ada Machine Developers <developers@ada-machine.org>"]
+maintainers-logins = ["Ada-Machine-Org", "ThyMYthOS"]
+tags = ["embedded", "registers", "svd", "nxp"]
+project-files = ["nxp_pac.gpr"]
+
+[configuration]
+generate_ada = false
+generate_c = false
+
+[configuration.variables]
+Device = { type = "Enum", values = [
+   "mimxrt1062",
+   "mk20d7",
+   "mk64f12",
+   "mk66f18",
+   "mkl26z4"
+] }
+
+[origin]
+hashes = [
+"sha256:56a46dc3f912573a8bd2eed360f07ea34206aecd82f3c8e300b25fe339fcb18f",
+"sha512:afdcc0bfcbe2d66635c615d404818de34217d6bc2a1f0075086a71828295d0ba6eadf6667d4ce49ef3cfabf209494cacc788a30426184b55f97099a01e4d9758",
+]
+url = "https://github.com/Ada-Machine-Org/ada-machine-svd/releases/download/2027.01.001/nxp_pac-2027.1.1.tar.gz"
+

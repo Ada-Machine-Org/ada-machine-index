@@ -1,0 +1,29 @@
+name = "nrf52_pac"
+description = "Registers of nRF52832, nRF52833 and nRF52840 in Ada and SPARK"
+version = "2027.1.1"
+licenses = "BSD-3-Clause"
+website = "https://github.com/Ada-Machine-Org/ada-machine-svd"
+authors = ["Ada-Machine-Org"]
+maintainers = ["Ada Machine Developers <developers@ada-machine.org>"]
+maintainers-logins = ["Ada-Machine-Org", "ThyMYthOS"]
+tags = ["embedded", "registers", "svd", "nrf52"]
+project-files = ["nrf52_pac.gpr"]
+
+[configuration]
+generate_ada = false
+generate_c = false
+
+[configuration.variables]
+Device = { type = "Enum", values = [
+   "nrf52832",
+   "nrf52833",
+   "nrf52840"
+] }
+
+[origin]
+hashes = [
+"sha256:49e3125e70613678ed743e0333242c24b08b4dd7b1e4fa6c3e4e08b939d4756e",
+"sha512:f609100b71531caba9777d6df0b0eae660d6bca4b6653649b0c0915df69a318f062e81135ab8beac4c6ee611a1413b6fe9050fd30655a900f21ad432be0ffe48",
+]
+url = "https://github.com/Ada-Machine-Org/ada-machine-svd/releases/download/2027.01.001/nrf52_pac-2027.1.1.tar.gz"
+

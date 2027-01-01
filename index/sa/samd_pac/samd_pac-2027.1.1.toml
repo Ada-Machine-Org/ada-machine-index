@@ -1,0 +1,72 @@
+name = "samd_pac"
+description = "Registers of SAMD21, SAMD51 and SAME5x in Ada and SPARK"
+version = "2027.1.1"
+licenses = "Apache-2.0"
+website = "https://github.com/Ada-Machine-Org/ada-machine-svd"
+authors = ["Ada-Machine-Org"]
+maintainers = ["Ada Machine Developers <developers@ada-machine.org>"]
+maintainers-logins = ["Ada-Machine-Org", "ThyMYthOS"]
+tags = ["embedded", "registers", "svd", "samd"]
+project-files = ["samd_pac.gpr"]
+
+[configuration]
+generate_ada = false
+generate_c = false
+
+[configuration.variables]
+Device = { type = "Enum", values = [
+   "atsamd21e15a",
+   "atsamd21e15b",
+   "atsamd21e16a",
+   "atsamd21e16b",
+   "atsamd21e17a",
+   "atsamd21e17d",
+   "atsamd21e18a",
+   "atsamd21g15a",
+   "atsamd21g15b",
+   "atsamd21g16a",
+   "atsamd21g16b",
+   "atsamd21g17a",
+   "atsamd21g17d",
+   "atsamd21g18a",
+   "atsamd21j15a",
+   "atsamd21j15b",
+   "atsamd21j16a",
+   "atsamd21j16b",
+   "atsamd21j17a",
+   "atsamd21j17d",
+   "atsamd21j18a",
+   "atsamd51g18a",
+   "atsamd51g19a",
+   "atsamd51j18a",
+   "atsamd51j19a",
+   "atsamd51j20a",
+   "atsamd51n19a",
+   "atsamd51n20a",
+   "atsamd51p19a",
+   "atsamd51p20a",
+   "atsame51g18a",
+   "atsame51g19a",
+   "atsame51j18a",
+   "atsame51j19a",
+   "atsame51j20a",
+   "atsame51n19a",
+   "atsame51n20a",
+   "atsame53j18a",
+   "atsame53j19a",
+   "atsame53j20a",
+   "atsame53n19a",
+   "atsame53n20a",
+   "atsame54n19a",
+   "atsame54n20a",
+   "atsame54p19a",
+   "atsame54p20a"
+] }
+
+[origin]
+hashes = [
+"sha256:cb7e66b7bb1b95888a2b8b561f9f77b3d3607d8858c2e4f0e329f54a54742045",
+"sha512:e0a53ee58b0347a86c95f9a45980a03417fba5b6572a3efc29767cda51d9681fbd5c655ccb224a99e67be4040f0360b0eb52faebbf35e972fd7a7e816dbf6d2d",
+]
+url = "https://github.com/Ada-Machine-Org/ada-machine-svd/releases/download/2027.01.001/samd_pac-2027.1.1.tar.gz"
+

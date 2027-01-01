@@ -1,0 +1,30 @@
+name = "cortexm_pac"
+description = "Registers of Cortex-M0+, M4, M7 and M33 in Ada and SPARK"
+version = "2027.1.1"
+licenses = "Apache-2.0"
+website = "https://github.com/Ada-Machine-Org/ada-machine-svd"
+authors = ["Ada-Machine-Org"]
+maintainers = ["Ada Machine Developers <developers@ada-machine.org>"]
+maintainers-logins = ["Ada-Machine-Org", "ThyMYthOS"]
+tags = ["embedded", "registers", "svd", "cortexm"]
+project-files = ["cortexm_pac.gpr"]
+
+[configuration]
+generate_ada = false
+generate_c = false
+
+[configuration.variables]
+Device = { type = "Enum", values = [
+   "cortex_m0plus",
+   "cortex_m33",
+   "cortex_m4",
+   "cortex_m7"
+] }
+
+[origin]
+hashes = [
+"sha256:90af3cd5820f82dee6add1abbe366cf81514959a1c02d1e4e795508c04b86e8b",
+"sha512:feb958edba613c062675b83cd124784bbf7c23be38f5fc28f02fa89e94a00dc674118b2a08cdd9a738da0295653a8e1d826d63e7fe121baeb95b343ec284d78c",
+]
+url = "https://github.com/Ada-Machine-Org/ada-machine-svd/releases/download/2027.01.001/cortexm_pac-2027.1.1.tar.gz"
+
