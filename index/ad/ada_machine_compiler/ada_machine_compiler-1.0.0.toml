@@ -1,0 +1,15 @@
+name = "ada_machine_compiler"
+version = "1.0.0"
+description = "For projects that name a GNAT with GCC as their compiler"
+maintainers = ["Ada Machine Developers <developers@ada-machine.org>"]
+maintainers-logins = ["Ada-Machine-Org", "ThyMYthOS"]
+licenses = "Apache-2.0"
+website = "https://github.com/Ada-Machine-Org/ada-machine-runtimes"
+tags = ["compiler", "embedded"]
+auto-gpr-with = false
+
+[configuration]
+disabled = true
+
+[origin]
+url = "file:../../../crates/ada_machine_compiler"
