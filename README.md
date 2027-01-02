@@ -20,3 +20,6 @@ alr publish --for-private-index
 The command checks the release and writes the manifest to `alire/releases/<crate>-<version>.toml`. It does not open a pull request. Copy the manifest to `index/<shelf>/<crate>/<crate>-<version>.toml`, where `<shelf>` is the first two letters of the crate name. Then open a pull request against the `Ada-Machine-Org/ada-machine-index` repository.
 
 For example, for crate `machine` version 0.1.0-dev, copy `alire/releases/machine-0.1.0-dev.toml` to `index/ma/machine/machine-0.1.0-dev.toml`. Then open a pull request against `Ada-Machine-Org/ada-machine-index`.
+
+## Crates without an archive
+`ada_machine_compiler` has no code and no release of its own. Its directory is [crates/ada_machine_compiler](crates/ada_machine_compiler), and the `origin` in its manifests is the path to it.

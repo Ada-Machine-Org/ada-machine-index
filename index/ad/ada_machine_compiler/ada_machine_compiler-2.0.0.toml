@@ -1,0 +1,25 @@
+name = "ada_machine_compiler"
+version = "2.0.0"
+description = "The default compiler of Ada Machine: GNAT-LLVM"
+maintainers = ["Ada Machine Developers <developers@ada-machine.org>"]
+maintainers-logins = ["Ada-Machine-Org", "ThyMYthOS"]
+licenses = "Apache-2.0"
+website = "https://github.com/Ada-Machine-Org/ada-machine-runtimes"
+tags = ["compiler", "embedded"]
+auto-gpr-with = false
+
+[configuration]
+disabled = true
+
+[[depends-on]]
+gnat_llvm = "*"
+
+#  With one of these, Alire takes version 1, which has no dependency
+[[forbids]]
+gnat_arm_elf = "*"
+gnat_avr_elf = "*"
+gnat_riscv64_elf = "*"
+gnat_xtensa_esp32_elf = "*"
+
+[origin]
+url = "file:../../../crates/ada_machine_compiler"
